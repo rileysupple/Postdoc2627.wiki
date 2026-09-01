@@ -14,3 +14,12 @@ First meeting, no summary.
 ## Action items
 * RKS: Find mouse and keyboard on Amazon and send to BB.
 * RKS: Work through material provided by BB. 
+
+# September 1, 2026
+## Summary of what I worked on
+* This morning I received my onboarding information including my MacID (suppler).
+* I worked through some of the lecture notes by Bonnetier and Dapogny. (I could not access the papers without institutional access).
+* I did not get to the textbook BB gave me at the last meeting, but I intend to start it this week.
+## Summary of what we discussed
+## Action items
+* RKS: Find mouse and keyboard and send to BB.
